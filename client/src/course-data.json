@@ -1,0 +1,880 @@
+{
+  "platform": {
+    "name": "CodStart",
+    "description": "Aprenda Programação do Zero",
+    "creator": {
+      "name": "Daniel Mota",
+      "role": "Criador da Plataforma",
+      "bio": "Desenvolvedor e educador apaixonado por compartilhar conhecimento de programação."
+    },
+    "disclaimer": "CodStart é uma plataforma educacional sem fins lucrativos. Todos os conteúdos foram curados de fontes públicas para fins educacionais."
+  },
+  "modules": [
+    {
+      "id": "logica",
+      "title": "Lógica",
+      "description": "Fundamentos essenciais para aprender a pensar como um programador. Aprenda algoritmos, fluxogramas e estruturas de dados básicas.",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "algoritmo",
+          "title": "Algoritmo",
+          "description": "Entenda o que é um algoritmo e como criar sequências lógicas de passos para resolver problemas. Aprenda a pensar de forma estruturada e criar soluções passo a passo.",
+          "videoUrl": "https://www.youtube.com/embed/JaTf3dhx464",
+          "youtubeId": "JaTf3dhx464",
+          "teacher": "Gustavo Guanabara",
+          "teacherChannel": "https://www.youtube.com/@cursoemvideo",
+          "duration": "35:47",
+          "order": 1
+        },
+        {
+          "id": "fluxograma",
+          "title": "Fluxograma",
+          "description": "Aprenda a visualizar algoritmos através de fluxogramas. Descubra como representar graficamente o fluxo de um programa e comunicar suas ideias de forma clara.",
+          "videoUrl": "https://www.youtube.com/embed/k14yJjjiPTY",
+          "youtubeId": "k14yJjjiPTY",
+          "teacher": "Gustavo Guanabara",
+          "teacherChannel": "https://www.youtube.com/@cursoemvideo",
+          "duration": "25:30",
+          "order": 2
+        },
+        {
+          "id": "vetores-matrizes",
+          "title": "Vetores e Matrizes",
+          "description": "Explore estruturas de dados fundamentais como vetores e matrizes. Aprenda como armazenar e organizar múltiplos dados de forma eficiente.",
+          "videoUrl": "https://www.youtube.com/embed/-as-EJN01g0",
+          "youtubeId": "-as-EJN01g0",
+          "teacher": "Gustavo Guanabara",
+          "teacherChannel": "https://www.youtube.com/@cursoemvideo",
+          "duration": "42:15",
+          "order": 3
+        },
+        {
+          "id": "entrada-saida",
+          "title": "Entrada e Saída de Dados",
+          "description": "Aprenda como receber dados do usuário e exibir resultados. Entenda como criar interação entre o programa e o usuário através de entrada e saída de dados.",
+          "videoUrl": "https://www.youtube.com/embed/3fgv8CgZkvE",
+          "youtubeId": "3fgv8CgZkvE",
+          "teacher": "Gustavo Guanabara",
+          "teacherChannel": "https://www.youtube.com/@cursoemvideo",
+          "duration": "31:20",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "estrutura-dados",
+      "title": "Estrutura de Dados",
+      "description": "Aprofunde seus conhecimentos em estruturas de dados avançadas. Domine Arrays, Listas, Pilhas, Filas, Árvores, Grafos e muito mais.",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "arrays",
+          "title": "Arrays",
+          "description": "Domine a estrutura de dados mais fundamental: arrays. Aprenda como trabalhar com coleções de elementos e otimizar seu código.",
+          "videoUrl": "https://www.youtube.com/embed/MweeZn1rR8s",
+          "youtubeId": "MweeZn1rR8s",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "28:45",
+          "order": 1
+        },
+        {
+          "id": "listas",
+          "title": "Listas",
+          "description": "Entenda listas como estruturas dinâmicas de dados. Aprenda quando usar listas em vez de arrays e como implementá-las corretamente.",
+          "videoUrl": "https://www.youtube.com/embed/MweeZn1rR8s",
+          "youtubeId": "MweeZn1rR8s",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "28:45",
+          "order": 2
+        },
+        {
+          "id": "pilhas",
+          "title": "Pilhas (Stack)",
+          "description": "Explore a estrutura de pilha com sua filosofia LIFO (Last In, First Out). Veja aplicações práticas e como implementar pilhas em seus projetos.",
+          "videoUrl": "https://www.youtube.com/embed/MweeZn1rR8s",
+          "youtubeId": "MweeZn1rR8s",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "28:45",
+          "order": 3
+        },
+        {
+          "id": "filas",
+          "title": "Filas (Queue)",
+          "description": "Aprenda sobre filas com sua filosofia FIFO (First In, First Out). Descubra quando e como usar filas em suas aplicações.",
+          "videoUrl": "https://www.youtube.com/embed/MweeZn1rR8s",
+          "youtubeId": "MweeZn1rR8s",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "28:45",
+          "order": 4
+        },
+        {
+          "id": "listas-ligadas",
+          "title": "Listas Ligadas",
+          "description": "Domine listas ligadas e entenda como elas diferem de arrays. Aprenda sobre ponteiros e referências em estruturas de dados.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 5
+        },
+        {
+          "id": "arvores",
+          "title": "Árvores",
+          "description": "Explore estruturas hierárquicas com árvores. Aprenda sobre árvores binárias, busca binária em árvores e algoritmos de travessia.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 6
+        },
+        {
+          "id": "grafos",
+          "title": "Grafos",
+          "description": "Aprenda sobre grafos e suas aplicações. Explore algoritmos de busca, caminhos mais curtos e representação de redes.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 7
+        },
+        {
+          "id": "hash-tables",
+          "title": "Hash Tables / Dicionários",
+          "description": "Domine hash tables e dicionários. Aprenda como implementar buscas rápidas e otimizar o acesso aos dados.",
+          "videoUrl": "https://www.youtube.com/embed/MweeZn1rR8s",
+          "youtubeId": "MweeZn1rR8s",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "28:45",
+          "order": 8
+        },
+        {
+          "id": "big-o",
+          "title": "Complexidade de Algoritmos (Big O)",
+          "description": "Entenda análise de complexidade e notação Big O. Aprenda a avaliar a eficiência de seus algoritmos e otimizá-los.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 9
+        }
+      ]
+    },
+    {
+      "id": "poo",
+      "title": "Programação Orientada a Objetos (POO)",
+      "description": "Aprenda os pilares da POO: Classes, Objetos, Encapsulamento, Herança, Polimorfismo e Abstração. Domine o paradigma mais utilizado no desenvolvimento moderno.",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "classes",
+          "title": "Classes",
+          "description": "Entenda o conceito fundamental de classes. Aprenda como definir estruturas que representam entidades do mundo real em seus programas.",
+          "videoUrl": "https://www.youtube.com/embed/OzQnacVGV7c",
+          "youtubeId": "OzQnacVGV7c",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "32:15",
+          "order": 1
+        },
+        {
+          "id": "objetos",
+          "title": "Objetos",
+          "description": "Aprenda a criar e trabalhar com objetos. Entenda instâncias de classes e como elas representam dados específicos.",
+          "videoUrl": "https://www.youtube.com/embed/SiBw7os-_zI",
+          "youtubeId": "SiBw7os-_zI",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "29:50",
+          "order": 2
+        },
+        {
+          "id": "atributos",
+          "title": "Atributos",
+          "description": "Domine atributos de classe. Aprenda como armazenar dados em objetos e acessá-los corretamente.",
+          "videoUrl": "https://www.youtube.com/embed/SiBw7os-_zI",
+          "youtubeId": "SiBw7os-_zI",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "29:50",
+          "order": 3
+        },
+        {
+          "id": "metodos",
+          "title": "Métodos",
+          "description": "Aprenda a criar métodos que definem o comportamento dos objetos. Entenda como encapsular lógica dentro de classes.",
+          "videoUrl": "https://www.youtube.com/embed/SiBw7os-_zI",
+          "youtubeId": "SiBw7os-_zI",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "29:50",
+          "order": 4
+        },
+        {
+          "id": "encapsulamento",
+          "title": "Encapsulamento",
+          "description": "Entenda o encapsulamento e controle de acesso. Aprenda a proteger dados e criar interfaces bem definidas para suas classes.",
+          "videoUrl": "https://www.youtube.com/embed/OzQnacVGV7c",
+          "youtubeId": "OzQnacVGV7c",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "32:15",
+          "order": 5
+        },
+        {
+          "id": "heranca",
+          "title": "Herança",
+          "description": "Explore herança e reutilização de código. Aprenda a criar hierarquias de classes e compartilhar funcionalidades.",
+          "videoUrl": "https://www.youtube.com/embed/9Td9b4f60R0",
+          "youtubeId": "9Td9b4f60R0",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "38:20",
+          "order": 6
+        },
+        {
+          "id": "polimorfismo",
+          "title": "Polimorfismo",
+          "description": "Domine polimorfismo e suas aplicações. Aprenda a criar código flexível que funciona com múltiplos tipos.",
+          "videoUrl": "https://www.youtube.com/embed/9Td9b4f60R0",
+          "youtubeId": "9Td9b4f60R0",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "38:20",
+          "order": 7
+        },
+        {
+          "id": "abstracao",
+          "title": "Abstração",
+          "description": "Aprenda abstração e como simplificar complexidade. Entenda como criar interfaces abstratas que definem contratos.",
+          "videoUrl": "https://www.youtube.com/embed/OzQnacVGV7c",
+          "youtubeId": "OzQnacVGV7c",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "32:15",
+          "order": 8
+        },
+        {
+          "id": "interfaces",
+          "title": "Interfaces",
+          "description": "Explore interfaces e como usá-las para definir contratos. Aprenda a criar código mais modular e testável.",
+          "videoUrl": "https://www.youtube.com/embed/OzQnacVGV7c",
+          "youtubeId": "OzQnacVGV7c",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "32:15",
+          "order": 9
+        },
+        {
+          "id": "classes-abstratas",
+          "title": "Classes Abstratas",
+          "description": "Domine classes abstratas e como usá-las para criar hierarquias bem estruturadas. Aprenda a forçar implementações em subclasses.",
+          "videoUrl": "https://www.youtube.com/embed/OzQnacVGV7c",
+          "youtubeId": "OzQnacVGV7c",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "32:15",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "id": "algoritmos",
+      "title": "Algoritmos",
+      "description": "Estude algoritmos clássicos de busca, ordenação e otimização. Aprenda técnicas avançadas como recursão, programação dinâmica e backtracking.",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "busca-linear",
+          "title": "Busca Linear",
+          "description": "Aprenda o algoritmo de busca mais simples. Entenda como procurar elementos em uma coleção de forma sequencial.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 1
+        },
+        {
+          "id": "busca-binaria",
+          "title": "Busca Binária",
+          "description": "Domine busca binária e seus requisitos. Aprenda como buscar eficientemente em dados ordenados.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 2
+        },
+        {
+          "id": "ordenacao",
+          "title": "Ordenação (Bubble, Quicksort, Merge Sort)",
+          "description": "Explore algoritmos de ordenação clássicos. Aprenda bubble sort, quicksort e merge sort, entendendo suas diferenças e aplicações.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 3
+        },
+        {
+          "id": "recursao",
+          "title": "Recursão",
+          "description": "Domine recursão e como pensar recursivamente. Aprenda a resolver problemas quebrando-os em subproblemas menores.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 4
+        },
+        {
+          "id": "prog-dinamica",
+          "title": "Programação Dinâmica",
+          "description": "Explore programação dinâmica e otimização. Aprenda a resolver problemas complexos com memoização e tabulação.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 5
+        },
+        {
+          "id": "backtracking",
+          "title": "Backtracking",
+          "description": "Aprenda backtracking e como explorar espaços de solução. Entenda como resolver problemas de satisfação de restrições.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 6
+        },
+        {
+          "id": "grafos-caminhos",
+          "title": "Grafos e Caminhos",
+          "description": "Explore algoritmos em grafos. Aprenda BFS, DFS, Dijkstra e como encontrar caminhos em redes.",
+          "videoUrl": "https://www.youtube.com/embed/PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "youtubeId": "PLpfKv2Mn_c-HTFozSx8iplzzBlQJnPs2j",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "Playlist",
+          "order": 7
+        }
+      ]
+    },
+    {
+      "id": "git",
+      "title": "Git e Controle de Versão",
+      "description": "Domine Git e controle de versão. Aprenda commits, branches, merges e colaboração em projetos com GitHub e GitLab.",
+      "order": 5,
+      "lessons": [
+        {
+          "id": "git-intro",
+          "title": "Git",
+          "description": "Introdução ao Git. Aprenda os conceitos fundamentais de controle de versão e como configurar seu ambiente.",
+          "videoUrl": "https://www.youtube.com/embed/PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "youtubeId": "PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "teacher": "Filipe Deschamps",
+          "teacherChannel": "https://www.youtube.com/@FilipeDeschamps",
+          "duration": "Playlist",
+          "order": 1
+        },
+        {
+          "id": "commits",
+          "title": "Commits",
+          "description": "Domine commits e como criar histórico limpo. Aprenda boas práticas de mensagens de commit.",
+          "videoUrl": "https://www.youtube.com/embed/PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "youtubeId": "PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "teacher": "Filipe Deschamps",
+          "teacherChannel": "https://www.youtube.com/@FilipeDeschamps",
+          "duration": "Playlist",
+          "order": 2
+        },
+        {
+          "id": "branch",
+          "title": "Branch",
+          "description": "Explore branches e como trabalhar em paralelo. Aprenda a criar, alternar e gerenciar branches eficientemente.",
+          "videoUrl": "https://www.youtube.com/embed/PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "youtubeId": "PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "teacher": "Filipe Deschamps",
+          "teacherChannel": "https://www.youtube.com/@FilipeDeschamps",
+          "duration": "Playlist",
+          "order": 3
+        },
+        {
+          "id": "merge",
+          "title": "Merge",
+          "description": "Domine merge e resolução de conflitos. Aprenda a integrar mudanças de diferentes branches.",
+          "videoUrl": "https://www.youtube.com/embed/PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "youtubeId": "PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "teacher": "Filipe Deschamps",
+          "teacherChannel": "https://www.youtube.com/@FilipeDeschamps",
+          "duration": "Playlist",
+          "order": 4
+        },
+        {
+          "id": "pull-request",
+          "title": "Pull Request",
+          "description": "Aprenda pull requests e fluxo de trabalho colaborativo. Entenda como revisar código e integrar mudanças.",
+          "videoUrl": "https://www.youtube.com/embed/PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "youtubeId": "PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "teacher": "Filipe Deschamps",
+          "teacherChannel": "https://www.youtube.com/@FilipeDeschamps",
+          "duration": "Playlist",
+          "order": 5
+        },
+        {
+          "id": "github-gitlab",
+          "title": "GitHub / GitLab",
+          "description": "Explore GitHub e GitLab. Aprenda a trabalhar com repositórios remotos e colaborar em projetos open source.",
+          "videoUrl": "https://www.youtube.com/embed/PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "youtubeId": "PLMy95_4XE08MmrpZeak9O_SHD5yLQAyEM",
+          "teacher": "Filipe Deschamps",
+          "teacherChannel": "https://www.youtube.com/@FilipeDeschamps",
+          "duration": "Playlist",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "web-frontend",
+      "title": "Desenvolvimento Web (Front-End)",
+      "description": "Aprenda a construir interfaces web modernas. Domine HTML, CSS, JavaScript e frameworks como React, Vue e Angular.",
+      "order": 6,
+      "lessons": [
+        {
+          "id": "html-estrutura",
+          "title": "HTML - Estrutura de Página",
+          "description": "Aprenda HTML e como estruturar páginas web. Entenda semântica e boas práticas de marcação.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 1
+        },
+        {
+          "id": "html-tags",
+          "title": "HTML - Tags",
+          "description": "Domine tags HTML e seus usos. Aprenda sobre elementos semânticos e como estruturar conteúdo corretamente.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 2
+        },
+        {
+          "id": "html-formularios",
+          "title": "HTML - Formulários",
+          "description": "Explore formulários HTML. Aprenda a criar inputs, validação básica e submissão de dados.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 3
+        },
+        {
+          "id": "html-semantica",
+          "title": "HTML - Semântica",
+          "description": "Aprenda semântica HTML. Entenda como usar tags semânticas para melhorar acessibilidade e SEO.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 4
+        },
+        {
+          "id": "css-layout",
+          "title": "CSS - Layout",
+          "description": "Domine layouts CSS. Aprenda positioning, display e como criar layouts responsivos.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 5
+        },
+        {
+          "id": "css-flexbox",
+          "title": "CSS - Flexbox",
+          "description": "Explore Flexbox. Aprenda a criar layouts flexíveis e responsivos com CSS Flexbox.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 6
+        },
+        {
+          "id": "css-grid",
+          "title": "CSS - Grid",
+          "description": "Domine CSS Grid. Aprenda a criar layouts complexos com CSS Grid.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 7
+        },
+        {
+          "id": "css-responsividade",
+          "title": "CSS - Responsividade",
+          "description": "Aprenda design responsivo. Entenda media queries e como criar sites que funcionam em todos os dispositivos.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 8
+        },
+        {
+          "id": "css-animacoes",
+          "title": "CSS - Animações",
+          "description": "Explore animações CSS. Aprenda transitions, keyframes e como criar efeitos visuais.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 9
+        },
+        {
+          "id": "js-dom",
+          "title": "JavaScript - DOM",
+          "description": "Domine DOM e manipulação de elementos. Aprenda a selecionar, criar e modificar elementos HTML com JavaScript.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 10
+        },
+        {
+          "id": "js-eventos",
+          "title": "JavaScript - Eventos",
+          "description": "Explore eventos JavaScript. Aprenda a responder a interações do usuário e criar experiências interativas.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 11
+        },
+        {
+          "id": "js-fetch",
+          "title": "JavaScript - Fetch / APIs",
+          "description": "Aprenda Fetch e como consumir APIs. Entenda requisições HTTP e trabalhe com dados remotos.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 12
+        },
+        {
+          "id": "js-promises",
+          "title": "JavaScript - Promises",
+          "description": "Domine Promises. Aprenda a trabalhar com operações assíncronas e evitar callback hell.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 13
+        },
+        {
+          "id": "js-async-await",
+          "title": "JavaScript - Async/Await",
+          "description": "Explore Async/Await. Aprenda sintaxe moderna para trabalhar com Promises de forma mais legível.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 14
+        },
+        {
+          "id": "react",
+          "title": "Frameworks - React",
+          "description": "Aprenda React. Domine componentes, hooks, estado e como construir aplicações web modernas.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 15
+        },
+        {
+          "id": "vue",
+          "title": "Frameworks - Vue",
+          "description": "Explore Vue.js. Aprenda a criar componentes reativos e aplicações web com Vue.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 16
+        },
+        {
+          "id": "angular",
+          "title": "Frameworks - Angular",
+          "description": "Domine Angular. Aprenda o framework completo para construir aplicações web escaláveis.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 17
+        }
+      ]
+    },
+    {
+      "id": "web-backend",
+      "title": "Desenvolvimento Web (Back-End)",
+      "description": "Aprenda a construir servidores e APIs. Domine conceitos de back-end, autenticação, bancos de dados e segurança.",
+      "order": 7,
+      "lessons": [
+        {
+          "id": "apis",
+          "title": "APIs",
+          "description": "Introdução a APIs. Aprenda o que são APIs e como construir interfaces para seus serviços.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 1
+        },
+        {
+          "id": "autenticacao",
+          "title": "Autenticação",
+          "description": "Domine autenticação. Aprenda sobre senhas, tokens e como implementar sistemas seguros de login.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 2
+        },
+        {
+          "id": "servidores",
+          "title": "Servidores",
+          "description": "Aprenda sobre servidores. Entenda como criar e gerenciar servidores web.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 3
+        },
+        {
+          "id": "banco-dados",
+          "title": "Banco de Dados",
+          "description": "Explore bancos de dados. Aprenda SQL, design de schemas e como persistir dados.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 4
+        },
+        {
+          "id": "seguranca",
+          "title": "Segurança",
+          "description": "Domine segurança web. Aprenda sobre vulnerabilidades comuns e como proteger suas aplicações.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "apis-avancado",
+      "title": "APIs",
+      "description": "Aprofunde seus conhecimentos em APIs. Aprenda REST, JSON, HTTP, WebSockets, OAuth e JWT.",
+      "order": 8,
+      "lessons": [
+        {
+          "id": "rest",
+          "title": "REST",
+          "description": "Domine arquitetura REST. Aprenda princípios RESTful e como projetar APIs bem estruturadas.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 1
+        },
+        {
+          "id": "json",
+          "title": "JSON",
+          "description": "Explore JSON. Aprenda formato JSON e como trabalhar com dados estruturados.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 2
+        },
+        {
+          "id": "http",
+          "title": "HTTP",
+          "description": "Aprenda HTTP. Entenda métodos, status codes e como funciona o protocolo web.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 3
+        },
+        {
+          "id": "websockets",
+          "title": "WebSockets",
+          "description": "Explore WebSockets. Aprenda comunicação bidirecional em tempo real.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 4
+        },
+        {
+          "id": "oauth",
+          "title": "OAuth",
+          "description": "Domine OAuth. Aprenda autenticação delegada e como integrar login social.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 5
+        },
+        {
+          "id": "jwt",
+          "title": "JWT",
+          "description": "Explore JWT. Aprenda tokens JWT e como implementar autenticação stateless.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "seguranca",
+      "title": "Segurança",
+      "description": "Aprenda segurança web e proteção de aplicações. Domine criptografia, hash, prevenção de ataques e boas práticas.",
+      "order": 9,
+      "lessons": [
+        {
+          "id": "hash",
+          "title": "Hash",
+          "description": "Aprenda hash. Entenda funções de hash e como usá-las para proteger dados.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 1
+        },
+        {
+          "id": "criptografia",
+          "title": "Criptografia",
+          "description": "Explore criptografia. Aprenda sobre criptografia simétrica e assimétrica.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 2
+        },
+        {
+          "id": "sql-injection",
+          "title": "Proteção contra SQL Injection",
+          "description": "Domine proteção contra SQL Injection. Aprenda como prevenir ataques de injeção.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 3
+        },
+        {
+          "id": "xss",
+          "title": "XSS",
+          "description": "Aprenda sobre XSS (Cross-Site Scripting). Entenda como prevenir ataques XSS.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 4
+        },
+        {
+          "id": "csrf",
+          "title": "CSRF",
+          "description": "Explore CSRF (Cross-Site Request Forgery). Aprenda como proteger suas aplicações.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 5
+        },
+        {
+          "id": "autenticacao-segura",
+          "title": "Autenticação Segura",
+          "description": "Domine autenticação segura. Aprenda boas práticas para proteger credenciais.",
+          "videoUrl": "https://www.youtube.com/embed/_gHr2Pe5LCY",
+          "youtubeId": "_gHr2Pe5LCY",
+          "teacher": "Fabio Akita",
+          "teacherChannel": "https://www.youtube.com/@AkitaOnRails",
+          "duration": "45:30",
+          "order": 6
+        }
+      ]
+    }
+  ],
+  "teachers": [
+    {
+      "id": "gustavo-guanabara",
+      "name": "Gustavo Guanabara",
+      "channel": "https://www.youtube.com/@cursoemvideo",
+      "bio": "Professor com mais de 20 anos de experiência em educação. Criador do canal Curso em Vídeo, um dos maiores canais educacionais de programação do YouTube."
+    },
+    {
+      "id": "fabio-akita",
+      "name": "Fabio Akita",
+      "channel": "https://www.youtube.com/@AkitaOnRails",
+      "bio": "Desenvolvedor experiente e educador. Conhecido como @AkitaOnRails, compartilha conhecimento sobre programação, desenvolvimento web e carreira em tecnologia."
+    },
+    {
+      "id": "filipe-deschamps",
+      "name": "Filipe Deschamps",
+      "channel": "https://www.youtube.com/@FilipeDeschamps",
+      "bio": "Desenvolvedor e criador de conteúdo educacional. Especialista em desenvolvimento web e compartilha conhecimento sobre programação e carreira."
+    }
+  ],
+  "terms": {
+    "title": "Termos de Uso - CodStart",
+    "content": "CodStart é uma plataforma educacional sem fins lucrativos dedicada ao ensino de programação. Todos os conteúdos foram curados de fontes públicas e educacionais para fins de aprendizado. A plataforma é mantida por Daniel Mota e seus colaboradores como um projeto comunitário para democratizar o acesso ao conhecimento de programação. Os vídeos apresentados são de autoria dos professores e criadores mencionados em cada aula. CodStart não possui fins lucrativos e é um projeto comunitário dedicado à educação em programação."
+  }
+}
